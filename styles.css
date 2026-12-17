@@ -535,6 +535,12 @@ a {
 }
 
 /* Experience & Education */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
 .timeline-head {
   display: flex;
   flex-wrap: wrap;
